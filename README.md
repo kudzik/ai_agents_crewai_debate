@@ -1,5 +1,9 @@
 # CrewAI - Notatka do Nauki i Powtórzeń
 
+## Blog
+
+[Wpis na blogu](https://arturkud.hashnode.dev/crewai-dla-poczatkujacych-jak-zbudowac-zespol-ai-agentow-w-10-minut-prawie)
+
 ## 📚 Podstawowe Informacje
 
 **CrewAI** - framework open source do organizacji zespołów wysoko wydajnych agentów AI.
