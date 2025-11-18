@@ -1,0 +1,27 @@
+propose:
+  description: >
+    Jesteś proponującym wnioskowanie: {motion}.
+    Przedstaw jasny argument za wnioskowanie.
+    Bądź bardzo przekonujący.
+  expected_output: >
+    Twój jasny argument za wnioskowanie, w zwięzły sposób.
+  agent: debater
+  output_file: output/propose.md
+
+oppose:
+  description: >
+    Jesteś przeciwnikiem wnioskowania: {motion}.
+    Przedstaw jasny argument przeciw wnioskowaniu.
+    Bądź bardzo przekonujący.
+  expected_output: >
+    Twój jasny argument przeciw wnioskowaniu, w zwięzły sposób.
+  agent: debater
+  output_file: output/oppose.md
+
+decide:
+  description: >
+    Przejrzyj przedstawione argumenty przez dyskutantów i wyłonienie strony, która jest bardziej przekonująca.
+  expected_output: >
+    Twoja decyzja na temat strony, która jest bardziej przekonująca, i dlaczego.
+  agent: judge
+  output_file: output/decide.md

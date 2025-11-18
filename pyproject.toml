@@ -1,0 +1,24 @@
+[project]
+name = "ai_agents_crewai_debate"
+version = "0.1.0"
+description = "ai-agents-crewai-debate using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.5.0"
+]
+
+[project.scripts]
+ai_agents_crewai_debate = "ai_agents_crewai_debate.main:run"
+run_crew = "ai_agents_crewai_debate.main:run"
+train = "ai_agents_crewai_debate.main:train"
+replay = "ai_agents_crewai_debate.main:replay"
+test = "ai_agents_crewai_debate.main:test"
+run_with_trigger = "ai_agents_crewai_debate.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
